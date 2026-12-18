@@ -1,6 +1,6 @@
 # Andrew Schoen
 
-Researcher at **All Purpose AI**, working across artificial intelligence, trustworthy multi-agent systems, mathematics, topology, mathematical physics, and cross-cultural psychology.
+Researcher at **[All Purpose](https://allpurpose.com/)**, working across artificial intelligence, trustworthy multi-agent systems, mathematics, topology, mathematical physics, and cross-cultural psychology.
 
 [Research homepage](https://andrewschoen.com) · [Google Scholar](https://scholar.google.com/citations?user=cmuAw8QAAAAJ) · [ORCID](https://orcid.org/0000-0003-0542-8463)
 
